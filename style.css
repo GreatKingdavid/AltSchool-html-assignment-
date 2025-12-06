@@ -1,10 +1,11 @@
-/* A very basic reset */
+/* Resets all elements to consistent starting point */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+/* Sets up the page foundation - colors, fonts, basic layout */
 body {
   margin: 0;
   padding: 0;
@@ -13,11 +14,11 @@ body {
   background-color: #734060;
   color: #333;
   min-height: 100vh;
-  overflow-x: hidden; /* Prevent horizontal scroll */
+  overflow-x: hidden; /*This one go Prevent horizontal scroll */
   width: 100%;
 }
 
-/* Container for responsiveness */
+/* Creates a centered content area with max-width for large screens */
 .container {
   width: 100%;
   max-width: 1200px;
@@ -26,6 +27,7 @@ body {
   overflow-x: hidden; /* Prevent container overflow */
 }
 
+/* Styles for headings and links - h1, h2, a */
 h1 {
   font-size: 2.5rem;
   margin-bottom: 0.5em;
@@ -45,7 +47,7 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Header - Mobile Optimized  */
+/* Top section with profile image and introduction - mobile-first */
 .header {
   color: white;
   background-color: #734060;
@@ -106,7 +108,7 @@ a:hover {
   max-width: 100%;
 }
 
-/* Description - Mobile Optimized  */
+/* Main introductory text block with subtle background */
 .description {
   background-color: rgba(255, 255, 255, 0.95);
   width: calc(108% - 30px);
@@ -142,7 +144,7 @@ a:hover {
   color: #916b83;
 }
 
-/* Ingredients - Mobile Optimized  */
+/* Recipe ingredients section with custom-styled lists */
 .ingredients {
   margin-left: auto;
   margin-right: auto;
@@ -225,7 +227,7 @@ a:hover {
   line-height: 1;
 }
 
-/* Instructions - Mobile Optimized  */
+/* Main heading for the instructions/cooking steps */
 .main {
   max-width: 1200px;
   margin: 30px auto;
@@ -245,7 +247,7 @@ a:hover {
   padding: 0 10px;
 }
 
-/* Cards Section - Mobile Optimized  */
+/* Grid of video/instruction cards - single column on mobile */
 .cards {
   display: grid;
   grid-template-columns: 1fr;
@@ -262,6 +264,7 @@ a:hover {
   width: 100%;
   box-sizing: border-box;
 }
+/* Each card contains video and description */
 
 .card {
   background-color: white;
@@ -329,6 +332,8 @@ a:hover {
   word-wrap: break-word;
 }
 
+/* Reusable button component with hover effects */
+
 .btn {
   color: #ffffff;
   padding: 12px 24px;
@@ -358,7 +363,8 @@ a:hover {
   margin-top: auto;
 }
 
-/* Notes Section - Mobile  */
+/* Additional tips and information in a fieldset */
+
 fieldset {
   border: 2px solid #d66be4;
   border-radius: 8px;
@@ -408,7 +414,8 @@ fieldset hr {
   width: 100%;
 }
 
-/* Nutrition Facts Section - Mobile */
+/* Table showing nutritional information */
+
 section {
   margin: 40px auto;
   max-width: 900px;
@@ -476,7 +483,8 @@ td em {
 
 
 
-/* Desktop - Your preferred layout */
+/* Media query that rearranges layout for larger screens (992px+) */
+
 @media (min-width: 992px) {
   .header-con {
     flex-direction: row;
