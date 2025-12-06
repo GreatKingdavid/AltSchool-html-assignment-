@@ -284,14 +284,14 @@ a:hover {
   transform: translateY(-3px);
 }
 
-.card_image {
+.card_vid {
   width: 100%;
   height: 499px;
   overflow: hidden;
   position: relative;
 }
 
-.card_image iframe {
+.card_vid iframe {
   width: 100%;
   height: 100%;
   border: none;
@@ -535,7 +535,7 @@ td em {
     margin-left: 10em;
   }
   
-  .card_image {
+  .card_vid {
     height: 200px;
   }
   
